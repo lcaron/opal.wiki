@@ -1,45 +1,50 @@
+# version 1.0.2 (2015-07-07) #
+
+This release fixes the following issues :
+  * [issue 46](https://github.com/lcaron/opal/issues/46) : 2 ImageSelector bugs, 1 improvement.
+
 # version 1.0.1 (2014-09-25) #
 
 This release fixes the following issues :
-  * [issue 37](https://code.google.com/p/opal/issues/detail?id=37) : Propose Opal as OSGI Bundle
-  * [issue 38](https://code.google.com/p/opal/issues/detail?id=38) : Not displaying "display name" (thanks to vetamames)
+  * [issue 37](https://github.com/lcaron/opal/issues/37) : Propose Opal as OSGI Bundle
+  * [issue 38](https://github.com/lcaron/opal/issues/38) : Not displaying "display name" (thanks to vetamames)
 
 # version 1.0.0 (2014-07-16) #
 
 This release fixes the following issues :
-  * [issue 29](https://code.google.com/p/opal/issues/detail?id=29) : In a Dialog widget, the size of the button is correct, so the label is not truncated
-  * [issue 30](https://code.google.com/p/opal/issues/detail?id=30) : DLItem getLastAction() method is now public
-  * [issue 31](https://code.google.com/p/opal/issues/detail?id=31) : In dualList, add method that do not trigger any selection or SelectionChange event,
-  * [issue 32](https://code.google.com/p/opal/issues/detail?id=32) : Duallist.add() method did not refresh the widget
-  * [issue 33](https://code.google.com/p/opal/issues/detail?id=33) : Duallist resizes correctly
-  * [issue 34](https://code.google.com/p/opal/issues/detail?id=34) : PropertyTable PTIntegerEditor can handle empty inputs
-  * [issue 35](https://code.google.com/p/opal/issues/detail?id=35) : Fix a problem with PreferenceWindow constructor
+  * [issue 29](https://github.com/lcaron/opal/issues/29) : In a Dialog widget, the size of the button is correct, so the label is not truncated
+  * [issue 30](https://github.com/lcaron/opal/issues/30) : DLItem getLastAction() method is now public
+  * [issue 31](https://github.com/lcaron/opal/issues/31) : In dualList, add method that do not trigger any selection or SelectionChange event,
+  * [issue 32](https://github.com/lcaron/opal/issues/32) : Duallist.add() method did not refresh the widget
+  * [issue 33](https://github.com/lcaron/opal/issues/33) : Duallist resizes correctly
+  * [issue 34](https://github.com/lcaron/opal/issues/34) : PropertyTable PTIntegerEditor can handle empty inputs
+  * [issue 35](https://github.com/lcaron/opal/issues/35) : Fix a problem with PreferenceWindow constructor
 
 # version 0.9.9e (2014-04-17) #
 
 This release fixes the following issues :
-  * [issue 28](https://code.google.com/p/opal/issues/detail?id=28) : add a new Listener [SelectionChangeListener](SelectionChangeListener.md) (thanks to Benjamin Klatt for his help), which is fired when a selection/de selection is done
+  * [issue 28](https://github.com/lcaron/opal/issues/28) : add a new Listener [SelectionChangeListener](SelectionChangeListener.md) (thanks to Benjamin Klatt for his help), which is fired when a selection/de selection is done
   * I discovered that in widgets in which SWT.CR is used, I forgot SWT.KEYPAD\_CR. It's fixed.
   * In OpalDialog, the icon for the convenient method ask was an exclamation mark instead of an interrogation mark !
 
 # version 0.9.9c (2014-04-05) #
 
 This release fixes the following issues :
-  * [issue 25](https://code.google.com/p/opal/issues/detail?id=25) : memory leak in OButton
-  * [issue 26](https://code.google.com/p/opal/issues/detail?id=26), [issue 27](https://code.google.com/p/opal/issues/detail?id=27), [issue 28](https://code.google.com/p/opal/issues/detail?id=28) : fix numerous problems in DualList (thanks to Benjamin Klatt for his help)
+  * [issue 25](https://github.com/lcaron/opal/issues/25) : memory leak in OButton
+  * [issue 26](https://github.com/lcaron/opal/issues/26), [issue 27](https://github.com/lcaron/opal/issues/27), [issue 28](https://github.com/lcaron/opal/issues/28) : fix numerous problems in DualList (thanks to Benjamin Klatt for his help)
 
 
 # version 0.9.9c (2014-04-05) #
 
 This release fixes the following issues :
-  * [issue 24](https://code.google.com/p/opal/issues/detail?id=24) : if you use BreadCrumb with images, the rendering was incorrect
+  * [issue 24](https://github.com/lcaron/opal/issues/24) : if you use BreadCrumb with images, the rendering was incorrect
   * unreferenced issue : in various widgets, dispose() method is more rigorous
 
 # version 0.9.9b (2014-03-17) #
 
 This release fixes the following issues :
-  * [issue 22](https://code.google.com/p/opal/issues/detail?id=22) : in the Multichoice Widget, if there is a lot of data, the elements in the popup window are displayed correctly
-  * [issue 23](https://code.google.com/p/opal/issues/detail?id=23) : problem when using Dialog widget when you have 2 screens
+  * [issue 22](https://github.com/lcaron/opal/issues/22) : in the Multichoice Widget, if there is a lot of data, the elements in the popup window are displayed correctly
+  * [issue 23](https://github.com/lcaron/opal/issues/23) : problem when using Dialog widget when you have 2 screens
   * unreferenced issue : problem when we want to initialize the PTComboEditor
 
 # version 0.9.9 (2014-02-28) #
@@ -53,8 +58,8 @@ The code has been cleaned, the comments and images have been modyfied in order t
   * HTML rendering accepts new tags : size, color, backgroundcolor.
 
 **_Bug fixes_**
-  * [Issue 20](https://code.google.com/p/opal/issues/detail?id=20) : Few bugs in bread crumb and OButton
-  * [Issue 21](https://code.google.com/p/opal/issues/detail?id=21) : MultiChoice NullPointerException
+  * [Issue 20](https://github.com/lcaron/opal/issues/20) : Few bugs in bread crumb and OButton
+  * [Issue 21](https://github.com/lcaron/opal/issues/21) : MultiChoice NullPointerException
 
 # version 0.9.7 (2013-11-17) #
 
