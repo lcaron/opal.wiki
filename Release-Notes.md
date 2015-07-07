@@ -1,6 +1,9 @@
-# version 1.0.2 (2015-07-07) #
+# version 1.0.2 (2015-07-XX To be realized) #
 
 This release fixes the following issues :
+  * [issue 40](https://github.com/lcaron/opal/issues/40) : Fix problems with Text Assist
+  * [issue 41](https://github.com/lcaron/opal/issues/41) : The InfiniteProgressPanel does not end when leaving the focus on the ongoing status.
+  * [issue 42](https://github.com/lcaron/opal/issues/42) : 
   * [issue 46](https://github.com/lcaron/opal/issues/46) : 2 ImageSelector bugs, 1 improvement.
 
 # version 1.0.1 (2014-09-25) #
