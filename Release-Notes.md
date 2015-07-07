@@ -5,6 +5,7 @@ This release fixes the following issues :
   * [issue 41](https://github.com/lcaron/opal/issues/41) : The InfiniteProgressPanel does not end when leaving the focus on the ongoing status.
   * [issue 42](https://github.com/lcaron/opal/issues/42) : Enhancement for RoundedToolbar
   * [issue 43](https://github.com/lcaron/opal/issues/43) : Problems with widget image resources
+  * [issue 45](https://github.com/lcaron/opal/issues/45) :  Allow to disable pseudo-HTML styling in MessageArea
   * [issue 46](https://github.com/lcaron/opal/issues/46) : 2 ImageSelector bugs, 1 improvement.
 
 # version 1.0.1 (2014-09-25) #
