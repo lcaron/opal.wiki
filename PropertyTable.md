@@ -58,7 +58,7 @@ table.addProperty(new PTProperty("password", "Password", "Enter your <i>password
 If no editor is set, the PropertyTable will use by default the **PTStringEditor**.
 
 ## PTStringEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptstringeditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptstringeditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptstringeditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptstringeditor.png)
 
 **Accepted data type :** All
 **Constructor :** `public PTStringEditor()`
@@ -70,7 +70,7 @@ This editor is used to modify any kind of property. It is represented by a Text 
 
 
 ## PTIntegerEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptintegereditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptintegereditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptintegereditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptintegereditor.png)
 
 **Accepted data type :** Integer
 **Constructor :** `public PTIntegerEditor()`
@@ -82,7 +82,7 @@ This editor is used to modify an Integer. It is represented by a Text widget tha
 
 
 ## PTFloatEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptfloateditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptfloateditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptfloateditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptfloateditor.png)
 
 **Accepted data type :** Float
 **Constructor :** `public PTFloatEditor()`
@@ -94,7 +94,7 @@ This editor is used to modify a Float. It is represented by a Text widget that a
 
 
 ## PTURLEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/pturleditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/pturleditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/pturleditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/pturleditor.png)
 
 **Accepted data type :** String (URL)
 **Constructor :** `public PTURLEditor()`
@@ -106,7 +106,7 @@ This editor is used to modify any kind of property. It is represented by a Text 
 
 
 ## PTPasswordEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptpasswordeditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptpasswordeditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptpasswordeditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptpasswordeditor.png)
 
 **Accepted data type :** All
 **Constructor :** `public PTPasswordEditor()`
@@ -118,7 +118,7 @@ This editor is used to modify any kind of property. It is represented by a Text 
 
 
 ## PTSpinnerEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptspinnereditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptspinnereditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptspinnereditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptspinnereditor.png)
 
 **Accepted data type :** Integer
 **Constructor :** `public PTSpinnerEditor(int minimumValue, int maximumValue)`
@@ -130,7 +130,7 @@ This editor is used to modify an Integer. It is represented by a Spinner widget.
 
 
 ## PTFileEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptfileeditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptfileeditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptfileeditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptfileeditor.png)
 
 **Accepted data type :** String
 **Constructor :** `public PTFileEditor()`
@@ -144,7 +144,7 @@ to pick a file.
 
 
 ## PTDirectoryEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptdirectoryeditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptdirectoryeditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptdirectoryeditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptdirectoryeditor.png)
 
 **Accepted data type :** String
 **Constructor :** `public PTDirectoryEditor()`
@@ -159,7 +159,7 @@ to pick a directory.
 
 
 ## PTComboEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptcomboeditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptcomboeditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptcomboeditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptcomboeditor.png)
 
 **Accepted data type :** All
 **Constructors :**
@@ -174,7 +174,7 @@ value, so you can use a Java Bean.
 
 
 ## PTCheckboxEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptcheckboxeditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptcheckboxeditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptcheckboxeditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptcheckboxeditor.png)
 
 **Accepted data type :** Boolean
 **Constructor :** `public PTCheckboxEditor()`
@@ -186,7 +186,7 @@ This editor is used to modify a boolean property. It is represented by a Checkbo
 
 
 ## PTColorEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptcoloreditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptcoloreditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptcoloreditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptcoloreditor.png)
 
 **Accepted data type :** org.eclipse.swt.graphics.Color
 **Constructor :** `public PTColorEditor()`
@@ -200,7 +200,7 @@ to pick a color.
 
 
 ## PTFontEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptfonteditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptfonteditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptfonteditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptfonteditor.png)
 
 **Accepted data type :** org.eclipse.swt.graphics.FontData
 **Constructor :** `public PTFontEditor()`
@@ -215,7 +215,7 @@ to pick a Font.
 
 
 ## PTDateEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptdateeditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptdateeditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptdateeditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptdateeditor.png)
 
 **Accepted data type :** java.util.date
 **Constructor :** `public PTDateEditor()`
@@ -227,7 +227,7 @@ This editor is used to modify a date (no time). It is represented by a DateTime 
 
 
 ## PTDimensionEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptdimensioneditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptdimensioneditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptdimensioneditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptdimensioneditor.png)
 
 **Accepted data type :** java.awt.Dimension
 **Constructor :** `public PTDimensionEditor()`
@@ -242,7 +242,7 @@ to enter the width and the height of a dimension.
 
 
 ## PTRectangleEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptrectangleeditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptrectangleeditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptrectangleeditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptrectangleeditor.png)
 
 **Accepted data type :** org.eclipse.swt.graphics.Rectangle
 **Constructor :** `public PTRectangleEditor()`
@@ -258,7 +258,7 @@ to enter the x coordinate, the y coordinate, the width and the height of a recta
 
 
 ## PTInsetsEditor ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptinsetseditor.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pt/ptinsetseditor.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptinsetseditor.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pt/ptinsetseditor.png)
 
 **Accepted data type :** java.awt.Insets
 **Constructor :** `public PTInsetsEditor()`
