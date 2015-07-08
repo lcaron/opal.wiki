@@ -1,4 +1,4 @@
-# version 1.0.2 (2015-07-XX To be realized) #
+# version 1.0.2 (2015-07-07) #
 
 This release fixes the following issues :
   * [issue 40](https://github.com/lcaron/opal/issues/40) : Fix problems with Text Assist
