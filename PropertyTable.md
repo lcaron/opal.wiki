@@ -272,8 +272,14 @@ to enter the top, the left, the bottom and the right part of an insets.
 You can add a `PTPropertyChangeListener` that is called when the value of the property has changed.
 The method is called `addChangeListener()`.
 
+# Update #
+
+If you wish to update the values, just call the methods `setProperties` or `refresh`.
+
 # Example #
 
-A snippet called **PropertyTableSnippet** is available in the directory **src/test/java/org/mihalis/opal/propertyTable**.
+2 snippets called **PropertyTableSnippet** and **PropertyTableSnippetRefresh** are available in the directory **src/test/java/org/mihalis/opal/propertyTable**.
 
-This example is also available here : https://github.com/lcaron/opal/blob/master/src/test/java/org/mihalis/opal/propertyTable/PropertyTableSnippet.java
+These examples are also available here : 
+  * https://github.com/lcaron/opal/blob/master/src/test/java/org/mihalis/opal/propertyTable/PropertyTableSnippet.java
+  * https://github.com/lcaron/opal/blob/master/src/test/java/org/mihalis/opal/propertyTable/PropertyTableSnippetRefresh.java
