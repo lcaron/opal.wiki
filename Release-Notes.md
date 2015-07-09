@@ -1,3 +1,8 @@
+# version 1.0.3 (2015-07-10) #
+
+This release fixes the following issues :
+  * [issue 47](https://github.com/lcaron/opal/issues/47) : add reset or rebuild to PropertyTable
+
 # version 1.0.2 (2015-07-07) #
 
 This release fixes the following issues :
