@@ -1,3 +1,13 @@
+# version 1.0.4 (2016-11-5) #
+
+This release fixes the following issues :
+  * [issue 51](https://github.com/lcaron/opal/issues/51) : Problem with RoundedToolItem.fireSelectionEvent
+  * [issue 53](https://github.com/lcaron/opal/issues/53) : Notifier not displayed on top of the main Shell on Mac
+  * [issue 54](https://github.com/lcaron/opal/issues/54) : AngleSlider selection event did not contain the source widget
+  * [issue 57](https://github.com/lcaron/opal/issues/57) : Problem Notifier on Linux
+  * [issue 58](https://github.com/lcaron/opal/issues/58) : Problem with HorizontalSpinner with negative values, and enhancement
+  * [issue 59](https://github.com/lcaron/opal/issues/59) : Enhancement for RangeSlider
+
 # version 1.0.3 (2015-07-10) #
 
 This release fixes the following issues :
@@ -22,11 +32,11 @@ This release fixes the following issues :
 # version 1.0.0 (2014-07-16) #
 
 This release fixes the following issues :
-  * [issue 29](https://github.com/lcaron/opal/issues/29) : In a Dialog widget, the size of the button is correct, so the label is not truncated
+  * [issue 29](https://github.com/lcaron/opal/issues/29) : In a Dialog widget, the size of the button is not correct, so the label is not truncated
   * [issue 30](https://github.com/lcaron/opal/issues/30) : DLItem getLastAction() method is now public
-  * [issue 31](https://github.com/lcaron/opal/issues/31) : In dualList, add method that do not trigger any selection or SelectionChange event,
+  * [issue 31](https://github.com/lcaron/opal/issues/31) : In dualList, add method do not trigger any selection or SelectionChange event,
   * [issue 32](https://github.com/lcaron/opal/issues/32) : Duallist.add() method did not refresh the widget
-  * [issue 33](https://github.com/lcaron/opal/issues/33) : Duallist resizes correctly
+  * [issue 33](https://github.com/lcaron/opal/issues/33) : Duallist resizes incorrectly
   * [issue 34](https://github.com/lcaron/opal/issues/34) : PropertyTable PTIntegerEditor can handle empty inputs
   * [issue 35](https://github.com/lcaron/opal/issues/35) : Fix a problem with PreferenceWindow constructor
 
@@ -83,7 +93,7 @@ The code has been cleaned, the comments and images have been modyfied in order t
 # version 0.9.6 (2013-10-24) #
 
 **_New features_**
-  * In CheckboxGroup, when we enable the group the previous "enabled" state is used (before, the widgets were enabled event if they have been disabled)
+  * In CheckboxGroup, when we enable the group the previous "enabled" state is used (before, the widgets were enabled even if they have been disabled)
 
 **_Bug fixes_**
   * Better display of Dialogs under MacOSX
@@ -141,7 +151,6 @@ The code has been cleaned, the comments and images have been modyfied in order t
 **_New widget_**
 
   * Calculator and Calculator combo, a widget that displays a calculator or a calculator in a combo box
-
 
 # version 0.9 (2012-03-31) #
 
