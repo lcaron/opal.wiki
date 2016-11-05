@@ -1,6 +1,6 @@
 # Introduction #
 
-![https://github.com/lcaron/opal/blob/wiki/images/horizontalSpinner.png](https://github.com/lcaron/opal/blob/wiki/images/horizontalSpinner.png)
+![https://github.com/lcaron/opal/blob/wiki/images/imageselector.png](https://github.com/lcaron/opal/blob/wiki/images/imageselector.png)
 
 A fancy image selector, widely inspired by work of Romain Guy.
 
