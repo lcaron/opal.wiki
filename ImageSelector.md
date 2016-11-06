@@ -48,7 +48,7 @@ You can change the look of the widget by setting the following properties :
 
 # Animation #
 
-An animation is available at http://opal.eclipselabs.org.codespot.com/hg.wiki/wink/imageSelector.swf
+An animation is available at https://github.com/lcaron/opal/raw/wiki/wink/imageSelector.swf
 
 
 # Example #
