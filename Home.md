@@ -1,6 +1,10 @@
 Welcome to the opal wiki!
 
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/intro.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/intro.png)
+
 You can read the [Introduction](https://github.com/lcaron/opal/wiki/Introduction) of this project, or access the [release notes](https://github.com/lcaron/opal/wiki/Release-Notes).
+
+Please note that this project is under Eclipse Public License ([http://www.eclipse.org/org/documents/epl-v10.php](http://www.eclipse.org/org/documents/epl-v10.php)).
 
 Currently Opal contains the following widgets :
 * __[Multichoice](https://github.com/lcaron/opal/wiki/Multichoice)__, a tool to select items.
