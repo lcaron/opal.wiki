@@ -6,7 +6,7 @@ This widget is dedicated to long task operations, widely inspired by work of Rom
 
 # Usage #
 
-An Infinite Progress Panel is attached to a shell. In fact, the panel is a transparent window (shell) located on another window.
+An Infinite Progress Panel is attached to a composite. In fact, the panel is a transparent window (shell) located on another window.
 
 The first thing to do is to get a panel :
 
