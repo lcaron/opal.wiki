@@ -1,3 +1,11 @@
+# version 1.0.5 (2017-5-31) #
+
+This release fixes the following issues :
+  * [issue 60](https://github.com/lcaron/opal/issues/60) : DualList.getSelection() returns wrong array size
+  * [issue 61](https://github.com/lcaron/opal/issues/61) : Update Notifier.java
+  * [issue 62](https://github.com/lcaron/opal/issues/62) : Added new functionality to RangeSlider via SWT style values.
+  * [issue 63](https://github.com/lcaron/opal/issues/63) : Infinite progress panel on composite
+
 # version 1.0.4 (2016-11-5) #
 
 This release fixes the following issues :
@@ -11,7 +19,7 @@ This release fixes the following issues :
 # version 1.0.3 (2015-07-10) #
 
 This release fixes the following issues :
-  * [issue 47](https://github.com/lcaron/opal/issues/47) : add reset or rebuild to PropertyTable
+  * [issue 47](https://github.com/lcaron/opal/issues/47) : Add reset or rebuild to PropertyTable
 
 # version 1.0.2 (2015-07-07) #
 
@@ -45,7 +53,7 @@ This release fixes the following issues :
 This release fixes the following issues :
   * [issue 28](https://github.com/lcaron/opal/issues/28) : add a new Listener [SelectionChangeListener](SelectionChangeListener.md) (thanks to Benjamin Klatt for his help), which is fired when a selection/de selection is done
   * I discovered that in widgets in which SWT.CR is used, I forgot SWT.KEYPAD\_CR. It's fixed.
-  * In OpalDialog, the icon for the convenient method ask was an exclamation mark instead of an interrogation mark !
+  * In OpalDialog, the icon for the convenient method **ask** was an exclamation mark instead of an interrogation mark !
 
 # version 0.9.9c (2014-04-05) #
 
@@ -142,7 +150,7 @@ The code has been cleaned, the comments and images have been modyfied in order t
 
 **_Bug fixes_**
   * The parser used in dialog boxes is better
-  * You can  open the dialog box in the middle of the screen or in the middle of the window
+  * You can open the dialog box in the middle of the screen or in the middle of the window
   * In the ask dialog, when we enter a value and press enter key, the dialog closes
   * You can select a tab in the preference window
 
@@ -189,7 +197,6 @@ Because I've almost reach my objectives (only a few widgets are missing), I deci
 **_New feature_**
 
   * PromptSupport, an utility class to add a support to your Text and Combo widgets.
-
 
 # version 0.11 (2011-11-12) #
 
