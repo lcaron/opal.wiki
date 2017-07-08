@@ -1,3 +1,9 @@
+# version 1.0.6 (2017-7-8) #
+
+This release fixes the following issues :
+  * [issue 66](https://github.com/lcaron/opal/issues/66) : Open access to shell object for PropertyWindow and TipOfTheDay widgets
+  * [issue 67](https://github.com/lcaron/opal/issues/67) : Fix IndexArrayOutOfBoundException in ImageSelector
+
 # version 1.0.5 (2017-5-31) #
 
 This release fixes the following issues :
