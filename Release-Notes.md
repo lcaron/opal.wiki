@@ -1,3 +1,8 @@
+# version 1.0.7 (2017-7-30) #
+
+This release fixes the following issues :
+  * [issue 68](https://github.com/lcaron/opal/issues/68) : Multichoice access to text widget 
+
 # version 1.0.6 (2017-7-8) #
 
 This release fixes the following issues :
