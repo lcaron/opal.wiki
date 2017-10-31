@@ -98,7 +98,7 @@ You can retrieve values by calling the method `public Map<String, Object> getVal
 Most of the widget are binded to a key. The key correspond to a key in the map used to configure the PreferenceWindow.
 
 ## PWLabel ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwlabel.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwlabel.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwlabel.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwlabel.png)
 
 **Accepted data type :** None
 **Constructor :** `public PWLabel(final String label)`
@@ -117,7 +117,7 @@ This widgdet is a label. The text can contains some pseudo-HTML tags for formatt
 
 
 ## PWSeparator ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwseparator.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwseparator.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwseparator.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwseparator.png)
 
 **Accepted data type :** None
 **Constructor :**
@@ -132,7 +132,7 @@ This widget is a separator, that can eventually contains a text and/or an image
 
 
 ## PWGroup ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwgroup.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwgroup.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwgroup.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwgroup.png)
 
 **Accepted data type :** None
 **Constructors :**
@@ -147,7 +147,7 @@ This widgdet is a group, that can have a label and/or a border. In a row, you ca
 
 
 ## PWStringText ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwstringtext.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwstringtext.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwstringtext.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwstringtext.png)
 
 **Accepted data type :** String
 **Constructor :** `public PWStringText(final String label, final String propertyKey)`
@@ -159,7 +159,7 @@ This widget is a text box. The user can type anything, there is no validation ru
 
 
 ## PWIntegerText ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwintegertext.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwintegertext.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwintegertext.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwintegertext.png)
 
 **Accepted data type :** Integer
 **Constructor :** `public PWIntegerText(final String label, final String propertyKey)`
@@ -171,7 +171,7 @@ This widget is a text box. The user can type only integers.
 
 
 ## PWFloatText ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwfloattext.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwfloattext.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwfloattext.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwfloattext.png)
 
 **Accepted data type :** Float
 **Constructor :** `public PWFloatText(final String label, final String propertyKey)`
@@ -183,7 +183,7 @@ This widget is a text box. The user can type only floats.
 
 
 ## PWURLText ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwurltext.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwurltext.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwurltext.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwurltext.png)
 
 **Accepted data type :** String
 **Constructor :** `public PWURLText(final String label, final String propertyKey)`
@@ -195,7 +195,7 @@ This widget is a text box. The user can type only URL. If a typed URL is not typ
 
 
 ## PWPasswordText ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwpassword.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwpassword.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwpassword.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwpassword.png)
 
 **Accepted data type :** String
 **Constructor :** `public PWPasswordText(final String label, final String propertyKey)`
@@ -207,7 +207,7 @@ This widget is a text box. The user can type passwords.
 
 
 ## PWTextarea ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwtextarea.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwtextarea.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwtextarea.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwtextarea.png)
 
 **Accepted data type :** String
 **Constructor :** `public PWTextarea(final String label, final String propertyKey)`
@@ -219,7 +219,7 @@ This widget is a text box for long texts (more than a line, for example a descri
 
 
 ## PWDirectoryChooser ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwdirectorychooser.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwdirectorychooser.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwdirectorychooser.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwdirectorychooser.png)
 
 **Accepted data type :** String
 **Constructor :** `public PWDirectoryChooser(final String label, final String propertyKey)`
@@ -231,7 +231,7 @@ This widget can be use to select a directory. Once the user clicks on the "Choos
 
 
 ## PWFileChooser ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwfilechooser.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwfilechooser.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwfilechooser.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwfilechooser.png)
 
 **Accepted data type :** String
 **Constructor :** `public PWFileChooser(final String label, final String propertyKey)`
@@ -243,7 +243,7 @@ This widget can be use to select a file. Once the user clicks on the "Choose..."
 
 
 ## PWFontChooser ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwfontchooser.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwfontchooser.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwfontchooser.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwfontchooser.png)
 
 **Accepted data type :** FontData
 **Constructor :** `public PWFontChooser(final String label, final String propertyKey)`
@@ -255,7 +255,7 @@ This widget can be use to select a font. Once the user clicks on the "Choose..."
 
 
 ## PWColorChooser ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwcolorchooser.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwcolorchooser.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwcolorchooser.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwcolorchooser.png)
 
 **Accepted data type :** Color
 **Constructor :** `public PWColorChooser(final String label, final String propertyKey)`
@@ -267,7 +267,7 @@ This widget can be use to select a color. Once the user clicks on the button, a 
 
 
 ## PWButton ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwbutton.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwbutton.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwbutton.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwbutton.png)
 
 **Accepted data type :** None
 **Constructor :** `public PWButton(final String label, final SelectionListener listener)`
@@ -279,7 +279,7 @@ This widget is a button, not associated to a value. You must specify an instance
 
 
 ## PWSpinner ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwspinner.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwspinner.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwspinner.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwspinner.png)
 
 **Accepted data type :** Integer
 **Constructor :** `public PWSpinner(final String label, final String propertyKey, final int min, final int max)`
@@ -291,7 +291,7 @@ This widget is a spinner. The value entered by the user should be between min an
 
 
 ## PWScale ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwscale.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwscale.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwscale.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwscale.png)
 
 **Accepted data type :** Integer
 **Constructor :** `public PWScale(final String label, final String propertyKey, final int min, final int max, final int increment)`
@@ -303,7 +303,7 @@ This widget is a slider. The value entered by the user should be between min and
 
 
 ## PWCheckbox ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwcheckbox.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwcheckbox.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwcheckbox.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwcheckbox.png)
 
 **Accepted data type :** Boolean
 **Constructor :** `public PWCheckbox(final String label, final String propertyKey)`
@@ -315,8 +315,8 @@ This widget is a chekbox.
 
 
 ## PWCombo ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwcombo1.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwcombo1.png)
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwcombo2.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwcombo2.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwcombo1.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwcombo1.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwcombo2.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwcombo2.png)
 
 **Accepted data type :** String if the combo box is editable, any object otherwise
 **Constructors :**
@@ -333,7 +333,7 @@ If the widget is editable, the value displayed in the combo are necessarly Strin
 
 
 ## PWRadio ##
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwradio.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/pwradio.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwradio.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/pwradio.png)
 
 **Accepted data type :** Any object
 **Constructor :**  `public PWRadio(final String label, final String prop, final Object... values)`
@@ -388,15 +388,15 @@ systemTab.add(new PWGroup("Open Mode").setEnabler(new EnabledIfTrue("show")).//
 
 By default, the preference window will show that :
 
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/enabled1.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/enabled1.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/enabled1.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/enabled1.png)
 
 When the user clicks on the "Show information button", the group "Open mode" is activated :
 
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/enabled2.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/enabled2.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/enabled2.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/enabled2.png)
 
 And when the users clicks on the radio button "Single Click", the 2 checkboxes are enabled :
 
-![http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/enabled3.png](http://opal.eclipselabs.org.codespot.com/hg.wiki/images/pw/enabled3.png)
+![https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/enabled3.png](https://raw.githubusercontent.com/lcaron/opal/wiki/images/pw/enabled3.png)
 
 
 
