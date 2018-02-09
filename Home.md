@@ -17,7 +17,7 @@ Currently Opal contains the following widgets :
 * __[Gradient composite](https://github.com/lcaron/opal/wiki/GradientComposite)__, a composite that displays a gradient in its background.
 * __[Image Selector](https://github.com/lcaron/opal/wiki/ImageSelector)__, a fancy image selector, 
 * __[Dialog box](https://github.com/lcaron/opal/wiki/DialogBox)__, a trivial Task Dialog API for SWT 
-* __[Horizontal Spinner](https://github.com/lcaron/opal/wiki/Spinner)__, a horizontal spinner
+* __[Horizontal Spinner](https://github.com/lcaron/opal/wiki/HorizontalSpinner)__, a horizontal spinner
 * __[Panels](https://github.com/lcaron/opal/wiki/Panels)__, 2 panels to make your forms nicer
 * __[CheckBoxGroup](https://github.com/lcaron/opal/wiki/Checkboxgroup)__, a group with a checkbox. When one clicks on the checkbox, the whole content of the group is deactivated.
 * __[HeapManager](https://github.com/lcaron/opal/wiki/HeapManager)__, a widget that displays the available heap size, the current heap size and a button to perform a Garbage Collecting.
