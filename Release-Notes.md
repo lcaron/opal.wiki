@@ -1,6 +1,18 @@
-# version 1.0.7 (2017-7-30) #
+# version 1.0.9 (2018-02-10) #
 
 This release fixes the following issues :
+  * [issue 73](https://github.com/lcaron/opal/issues/73) : Disabled items in multiselection RoundedToolbar generate SelectionEvents
+  * [issue 74](https://github.com/lcaron/opal/issues/74) : Sort/unsort on PropertyTable
+  * [issue 75](https://github.com/lcaron/opal/issues/75) : RoundedToolbar does not distinguish mouse right- and left-click 
+
+# version 1.0.8 (2017-12-14) #
+
+This release fixes the following issue :
+  * [issue 72](https://github.com/lcaron/opal/issues/72) : PropertyTable unsort() results in error 
+
+# version 1.0.7 (2017-7-30) #
+
+This release fixes the following issue :
   * [issue 68](https://github.com/lcaron/opal/issues/68) : Multichoice access to text widget 
 
 # version 1.0.6 (2017-7-8) #
